@@ -76,12 +76,23 @@ async def on_message(message):
             rating = rating+1
         if "gambwex" in nice_text:
             rating = rating+2
+        if "tuevox" in nice_text:
+            rating = rating+2
         if "bonus" in nice_text:
             rating = rating+1
         if "withdraw" in nice_text:
             rating = rating+1
         if "reward" in nice_text:
             rating = rating+1
+        if "beastgames" in nice_text:
+            rating = rating+2
+        if "cenat" in nice_text:
+            rating = rating+1
+        if "casino" in nice_text:
+            rating = rating+1
+        if "casino" in nice_text:
+            rating = rating+1
+
 
         if rating > 5:
             duration = datetime.timedelta(minutes=30) # i dont like deltatime
