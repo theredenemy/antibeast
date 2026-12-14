@@ -9,6 +9,7 @@ import datetime
 import os
 import configHelper
 from dotenv import load_dotenv
+import requests
 
 load_dotenv()
 config_file = "bot.ini"
@@ -26,7 +27,7 @@ if not os.path.isdir(uid_imgs_dir):
     os.makedirs(uid_imgs_dir)
 img_exts = (".png", ".jpg", ".jpeg", ".webp") # if some insane fuck uses a bitmap image to bypass this istg
 def download_file(url, filename):
-    import requests
+    
     file_data = requests.get(url, allow_redirects=True)
     open(filename, 'wb').write(file_data.content)
     return filename
